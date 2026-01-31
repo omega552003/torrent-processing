@@ -26,8 +26,8 @@ process()
     rsync -r --info=progress2 "$SRCDIR/" "$DESTINATION" # If it's a folder copy its contents to the destination.
     echo "Completed."
   fi
-  chown -R apps:apps "$DESTINATION" # Change the owner of the destination
-  chmod -R 777 "$DESTINATION" # Change the permissions of the destination
+  chown -R [USER]:[GROUP] "$DESTINATION" # Change the owner of the destination
+  chmod -R [###] "$DESTINATION" # Change the permissions of the destination
   echo "Permissions set for " "$DESTINATION"
 }
 
